@@ -1,0 +1,731 @@
+/* --- Skandinaavinen hyvinvointityyli --- */
+:root {
+  --bg-linen: #F6F4F0;
+  --bg-white: #FFFFFF;
+  --forest-green: #1D3C34;
+  --forest-dark: #122721;
+  --bronze: #A67C52;
+  --bronze-hover: #8F6944;
+  --contact-bg: #E9EFEA;
+  --text-main: #212925;
+  --text-muted: #5A6660;
+  --border-light: #DDD7CE;
+  --shadow-soft: 0 12px 35px rgba(29, 60, 52, 0.06);
+  --shadow-hover: 0 20px 45px rgba(29, 60, 52, 0.12);
+  --transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --font-serif: 'Lora', serif;
+  --font-sans: 'DM Sans', sans-serif;
+}
+
+/* Yleiset asetukset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-linen);
+  color: var(--text-main);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* Kontit ja otsikot */
+.section-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 4rem auto;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--bronze);
+  background-color: rgba(166, 124, 82, 0.1);
+  padding: 0.4rem 1.1rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  color: var(--forest-green);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.section-desc {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+}
+
+/* --- Header & Navigointi --- */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(246, 244, 240, 0.92);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+  border-bottom: 1px solid var(--border-light);
+  transition: var(--transition);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.logo-text {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--forest-green);
+  line-height: 1.1;
+}
+
+.logo-sub {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--bronze);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2.2rem;
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-main);
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--bronze);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--bronze);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-header-phone {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 1px solid var(--border-light);
+  padding: 0.55rem 1.1rem;
+  border-radius: 50px;
+  color: var(--forest-green);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-header-phone:hover {
+  border-color: var(--bronze);
+  color: var(--bronze);
+  background: rgba(166, 124, 82, 0.05);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--forest-green);
+  transition: var(--transition);
+}
+
+
+/* --- Aloitusosio (Hero): Täysleveä, keskitetty ja ilmava --- */
+.hero-section {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10rem 0 6rem 0;
+  background: linear-gradient(180deg, var(--bg-linen) 0%, #EFECE4 100%);
+  text-align: center;
+}
+
+.hero-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.hero-pill {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--bronze);
+  background: rgba(166, 124, 82, 0.1);
+  padding: 0.45rem 1.2rem;
+  border-radius: 50px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 5.2vw, 4.2rem);
+  font-weight: 600;
+  color: var(--forest-green);
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 720px;
+  margin: 0 auto 2.5rem auto;
+  line-height: 1.75;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.btn-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bronze);
+  color: var(--bg-linen);
+  padding: 1rem 2.2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 8px 25px rgba(166, 124, 82, 0.3);
+  transition: var(--transition);
+}
+
+.btn-solid:hover {
+  background: var(--bronze-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(166, 124, 82, 0.4);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--forest-green);
+  padding: 1rem 2.2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid var(--border-light);
+  transition: var(--transition);
+}
+
+.btn-ghost:hover {
+  border-color: var(--forest-green);
+  background: rgba(29, 60, 52, 0.04);
+  transform: translateY(-2px);
+}
+
+.btn-ghost-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--forest-green);
+  padding: 1rem 2.2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 1px solid var(--forest-green);
+  transition: var(--transition);
+}
+
+.btn-ghost-dark:hover {
+  background: var(--forest-green);
+  color: var(--bg-linen);
+  transform: translateY(-2px);
+}
+
+
+/* --- Palvelut: 2x2-ruudukko, vihreä pystyreunus ja Kenelle hoito sopii -nosto --- */
+.services-section {
+  padding: 7rem 0;
+  background: var(--bg-white);
+}
+
+.services-grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+.service-card {
+  background: var(--bg-linen);
+  border: 1px solid var(--border-light);
+  border-radius: 18px;
+  padding: 2.8rem;
+  position: relative;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  border-left: 6px solid var(--forest-green);
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+
+.service-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--forest-green);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.service-card p {
+  font-size: 1.02rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.who-it-is-for {
+  margin-top: auto;
+  border-top: 1px solid var(--border-light);
+  padding-top: 1.4rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.who-it-is-for strong {
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bronze);
+  margin-bottom: 0.3rem;
+}
+
+
+/* --- Hinnasto: Kapeampi, keskitetty yksi-palstainen valkoinen kortti pehmeällä varjolla --- */
+.pricing-section {
+  padding: 7rem 0;
+  background: linear-gradient(180deg, var(--bg-white) 0%, var(--bg-linen) 100%);
+}
+
+.pricing-card-single {
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 24px;
+  padding: 3rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.pricing-list-clean {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.pricing-list-clean li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.3rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.pricing-list-clean li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.price-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.price-tag {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bronze);
+  white-space: nowrap;
+}
+
+.pricing-footer-note {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.pricing-footer-note strong {
+  color: var(--forest-green);
+}
+
+
+/* --- Tietoa meistä --- */
+.story-section {
+  padding: 7rem 0;
+  background: var(--bg-white);
+}
+
+.story-wrapper-clean {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: center;
+  background: var(--bg-linen);
+  border-radius: 24px;
+  padding: 4rem;
+  border: 1px solid var(--border-light);
+}
+
+.story-text .story-lead {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  color: var(--forest-green);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.story-text p {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  margin-bottom: 1.5rem;
+}
+
+.story-quote-box {
+  background: var(--forest-green);
+  color: var(--bg-linen);
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.quote-symbol {
+  font-family: var(--font-serif);
+  font-size: 4rem;
+  color: var(--bronze);
+  line-height: 0.5;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.story-quote-box p {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+  color: #F6F4F0;
+}
+
+.quote-author {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--bronze);
+}
+
+
+/* --- Usein kysytyt kysymykset (FAQ) --- */
+.faq-section {
+  padding: 7rem 0;
+  background: var(--bg-linen);
+}
+
+.faq-accordion {
+  max-width: 750px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.faq-item {
+  background: var(--bg-white);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+}
+
+.faq-item:hover {
+  border-color: var(--bronze);
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--forest-green);
+  cursor: pointer;
+  gap: 1rem;
+}
+
+.faq-icon {
+  width: 30px;
+  height: 30px;
+  background: var(--bg-linen);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bronze);
+  font-weight: 700;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.faq-item.active .faq-icon {
+  background: var(--bronze);
+  color: var(--bg-linen);
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  background: var(--bg-white);
+}
+
+.faq-answer-inner {
+  padding: 0 2rem 1.8rem 2rem;
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 300px;
+}
+
+
+/* --- Yhteystiedot: Rauhallinen vaaleanvihreä (#E9EFEA) yhteystietolaatikko --- */
+.contact-section {
+  padding: 7rem 0 4rem 0;
+  background: var(--bg-white);
+}
+
+.contact-info-box {
+  background: var(--contact-bg);
+  border-radius: 28px;
+  padding: 4rem;
+  text-align: center;
+  border: 1px solid #D1DBD2;
+  box-shadow: var(--shadow-soft);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-intro {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+}
+
+.contact-details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+  text-align: left;
+  background: var(--bg-white);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid #D8E0D7;
+}
+
+.contact-item strong {
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--bronze);
+  margin-bottom: 0.4rem;
+}
+
+.contact-item span,
+.contact-item a {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--forest-green);
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
+.contact-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 4rem;
+  color: #7A8780;
+  font-size: 0.88rem;
+}
+
+
+/* --- Responsiivisuus --- */
+@media (max-width: 900px) {
+  .services-grid-2x2,
+  .story-wrapper-clean,
+  .contact-details-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 350px;
+    height: 100vh;
+    background: var(--bg-linen);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1001;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+    z-index: 1002;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -6px);
+  }
+
+  .contact-info-box {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .story-wrapper-clean {
+    padding: 2.5rem 1.5rem;
+  }
+}

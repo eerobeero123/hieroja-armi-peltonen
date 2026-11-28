@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoitavat Kädet – Hieronta & Vyöhyketerapia | Turku</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigointi -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#etusivu" class="brand-logo">
+        <span class="logo-text">Hoitavat Kädet</span>
+        <span class="logo-sub">Hieronta & Vyöhyketerapia</span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#palvelut" class="nav-link">Palvelut</a>
+        <a href="#hinnasto" class="nav-link">Hinnasto</a>
+        <a href="#tietoa" class="nav-link">Tietoa meistä</a>
+        <a href="#ukk" class="nav-link">UKK</a>
+        <a href="#yhteystiedot" class="nav-link">Yhteystiedot</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0407674733" class="btn-header-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>040 767 4733</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Avaa valikko">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Aloitusosio (Hero): Täysleveä, keskitetty ja ilmava -->
+  <section class="hero-section" id="etusivu">
+    <div class="hero-container">
+      <div class="hero-content-centered">
+        <span class="hero-pill">Turku • Ammattitaitoista kehonhuoltoa</span>
+        <h1 class="hero-title">Kehon ja mielen tasapainoa hieronnalla ja vyöhyketerapialla Turussa</h1>
+        <p class="hero-subtitle">AME-Hieronta- ja vyöhyketerapiapalvelu Hoitavat Kädet tarjoaa ammattitaitoista ja syvästi rentouttavaa hoitoa arjen kiireiden keskelle. Anna kehosi palautua ja mielesi rauhoittua luonnonmukaisilla hoidoilla.</p>
+        <div class="hero-buttons">
+          <a href="tel:0407674733" class="btn-solid">Varaa aika: 040 767 4733</a>
+          <a href="#hinnasto" class="btn-ghost">Katso hinnasto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Palvelut: 2x2-ruudukko, vihreä pystyreunus ja Kenelle hoito sopii -nosto -->
+  <section class="services-section" id="palvelut">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Palvelut</span>
+        <h2 class="section-heading">Hoitomuodot hyvinvointisi tueksi</h2>
+        <p class="section-desc">Valitse tarpeisiisi sopiva hoito. Jokainen hoito toteutetaan ammattitaidolla kehon kuuntelua kunnioittaen.</p>
+      </div>
+
+      <div class="services-grid-2x2">
+        <!-- Kortti 1 -->
+        <div class="service-card">
+          <h3>Klassinen hieronta</h3>
+          <p>Tehokas ja rentouttava lihaskäsittely, joka lievittää niska-hartiaseudun ja selän jännityksiä, vilkastuttaa verenkiertoa ja palauttaa kehon joustavuuden.</p>
+          <div class="who-it-is-for">
+            <strong>Kenelle hoito sopii?</strong>
+            <span>Päänsärystä, lihasjumeista tai stressistä kärsiville sekä palautumisen tueksi.</span>
+          </div>
+        </div>
+
+        <!-- Kortti 2 -->
+        <div class="service-card">
+          <h3>Purentalihashieronta</h3>
+          <p>Koko pään, kasvojen, niskan ja niskanmyötäisten purentalihasten tarkkaa ja vapauttavaa käsittelyä, joka lievittää hampaiden narskuttelua ja leukojen kireyttä.</p>
+          <div class="who-it-is-for">
+            <strong>Kenelle hoito sopii?</strong>
+            <span>Leukojen väsymyksestä, hampaiden narskuttelusta tai kasvojen alueen jännityksistä kärsiville.</span>
+          </div>
+        </div>
+
+        <!-- Kortti 3 -->
+        <div class="service-card">
+          <h3>Vyöhyketerapia</h3>
+          <p>Kehon heijastealueiden painelua ja stimulointia, joka aktivoi kehon omia parantavia voimia, tasapainottaa elintoimintoja ja syventää rentoutumista.</p>
+          <div class="who-it-is-for">
+            <strong>Kenelle hoito sopii?</strong>
+            <span>Kokonaisvaltaista hyvinvointia, stressin lievitystä ja elinvoimaa kaipaaville.</span>
+          </div>
+        </div>
+
+        <!-- Kortti 4 -->
+        <div class="service-card">
+          <h3>Kuumakivihieronta</h3>
+          <p>Lämpimillä basalttikivillä ja pehmeillä öljyillä tehtävä hemmotteleva hieronta, jossa lämpö syvärentouttaa lihakset ja rauhoittaa mieltä tehokkaasti.</p>
+          <div class="who-it-is-for">
+            <strong>Kenelle hoito sopii?</strong>
+            <span>Syvää rentoutumista, stressin purkua ja viluisuuden lievitystä kaipaaville.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hinnasto: Kapeampi, keskitetty yksi-palstainen valkoinen kortti pehmeällä varjolla -->
+  <section class="pricing-section" id="hinnasto">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Hinnasto</span>
+        <h2 class="section-heading">Selkeät ja reilut hinnat</h2>
+        <p class="section-desc">Hinnat sisältävät arvonlisäveron. Voit valita tarpeeseesi parhaiten sopivan keston.</p>
+      </div>
+
+      <div class="pricing-card-single">
+        <ul class="pricing-list-clean">
+          <li>
+            <span class="price-title">Hieronta 30 min</span>
+            <span class="price-tag">35 €</span>
+          </li>
+          <li>
+            <span class="price-title">Hieronta 45 min</span>
+            <span class="price-tag">45 €</span>
+          </li>
+          <li>
+            <span class="price-title">Hieronta 60 min</span>
+            <span class="price-tag">55 €</span>
+          </li>
+          <li>
+            <span class="price-title">Hieronta 90 min</span>
+            <span class="price-tag">75 €</span>
+          </li>
+          <li>
+            <span class="price-title">Vyöhyketerapia 60 min</span>
+            <span class="price-tag">60 €</span>
+          </li>
+          <li>
+            <span class="price-title">Purentalihashieronta</span>
+            <span class="price-tag">alk. 55 €</span>
+          </li>
+          <li>
+            <span class="price-title">Kuumakivihieronta</span>
+            <span class="price-tag">kysy tarjous</span>
+          </li>
+          <li>
+            <span class="price-title">Sarjakortti (4 x hieronta 60 min)</span>
+            <span class="price-tag">195 €</span>
+          </li>
+          <li>
+            <span class="price-title">Lahjakortti (vapaavalintainen summa)</span>
+            <span class="price-tag">alkaen 35 €</span>
+          </li>
+        </ul>
+        <div class="pricing-footer-note">
+          📞 Varmista aikasi ja kysy lisätietoja tai lahjakortteja soittamalla numeroon <strong>040 767 4733</strong>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tietoa meistä -->
+  <section class="story-section" id="tietoa">
+    <div class="section-container">
+      <div class="story-wrapper-clean">
+        <div class="story-text">
+          <span class="section-tag">Yrityksestämme</span>
+          <h2 class="section-heading">Hoitavat Kädet Turussa</h2>
+          <p class="story-lead">AME-Hieronta- ja vyöhyketerapiapalvelu Hoitavat Kädet tarjoaa turkulaisille laadukasta, lämminsydämistä ja ammattitaitoista kehonhuoltoa.</p>
+          <p>Uskomme siihen, että jokainen ansaitsee hetken rauhaa ja oman kehon kuuntelua. Hoidoissamme yhdistyvät pitkäaikainen ammattitaito, rauhallinen tunnelma sekä yksilöllinen ote. Tervetuloa hoitoon, jossa Sinä olet keskiössä.</p>
+        </div>
+        <div class="story-quote-box">
+          <span class="quote-symbol">“</span>
+          <p>Kehon ja mielen tasapaino on paras lahja terveydellesi.</p>
+          <span class="quote-author">Hoitavat Kädet</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Usein kysytyt kysymykset (FAQ) -->
+  <section class="faq-section" id="ukk">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">UKK</span>
+        <h2 class="section-heading">Usein kysytyt kysymykset</h2>
+        <p class="section-desc">Vastauksia yleisimpiin kysymyksiin ajanvarauksesta, lahjakorteista ja hoitoon saapumisesta.</p>
+      </div>
+
+      <div class="faq-accordion" id="faqAccordion">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Miten varaan ajan hoitoon?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Ajanvaraus käy vaivattomasti soittamalla numeroon <strong>040 767 4733</strong>. Puhelimitse voimme samalla kartoittaa tarpeisiisi parhaiten sopivan hoitomuodon ja keston.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Miten valmistaudun hierontaan tai vyöhyketerapiaan?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Hoitoon on hyvä saapua rauhallisin mielin ilman kiirettä. Vältä raskasta ruokailua juuri ennen hoitoa ja juo runsaasti vettä hoidon jälkeen, jotta keho palautuu tehokkaasti.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Saako Hoitavilta Käsiltä lahjakortteja?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Kyllä! Lahjakortti rentouttavaan hoitoon on arvostettu lahja läheiselle tai ystävälle. Voit tilata tai noutaa lahjakortin soittamalla etukäteen numeroon <strong>040 767 4733</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Missä yritys sijaitsee Turussa?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Toimimme Turun alueella. Tarkka osoite ja saapumisohjeet ilmoitetaan aina ajanvarauksen yhteydessä.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yhteystiedot: Rauhallinen vaaleanvihreä (#E9EFEA) yhteystietolaatikko -->
+  <section class="contact-section" id="yhteystiedot">
+    <div class="section-container">
+      <div class="contact-info-box">
+        <span class="section-tag">Yhteystiedot</span>
+        <h2 class="section-heading">Ota yhteyttä ja varaa aika</h2>
+        <p class="contact-intro">AME-Hieronta- ja vyöhyketerapiapalvelu Hoitavat Kädet palvelee Turussa sopimuksen mukaan.</p>
+        
+        <div class="contact-details-grid">
+          <div class="contact-item">
+            <strong>Sijainti</strong>
+            <span>Turku (tarkka osoite ajanvarauksen yhteydessä)</span>
+          </div>
+          <div class="contact-item">
+            <strong>Puhelin</strong>
+            <a href="tel:0407674733">040 767 4733</a>
+          </div>
+          <div class="contact-item">
+            <strong>Ajanvaraus</strong>
+            <span>Puhelimitse sopimuksen mukaan</span>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:0407674733" class="btn-solid">Soita 040 767 4733</a>
+          <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn-ghost-dark">Avaa Google Maps</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AME-Hieronta- ja vyöhyketerapiapalvelu Hoitavat Kädet. Kaikki oikeudet pidätetään.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
